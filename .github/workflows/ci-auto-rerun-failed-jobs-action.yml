@@ -35,7 +35,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: userdocs/gh-cli-workflow-reruns/actions/auto-rerun-failed@35a6af99281abf47de8e5cca9c737857f37a81e8 # main
+      - uses: userdocs/gh-cli-workflow-reruns/actions/auto-rerun-failed@3bafba0f9b99ffcf83446ed086012bade4430ef8 # main
         with:
           run_id: ${{ inputs.run_id }}
           attempts: ${{ inputs.attempts }}
